@@ -21,19 +21,22 @@
 - **Júlia Nascimento Barreto**. Author.
   [](https://orcid.org/0009-0004-2851-7770)
 
+- **Hortênsia Nunes Braz de Oliveira**. Author.
+  [](https://orcid.org/0009-0002-3638-7211)
+
 ## Citation
 
 Source:
 [`DESCRIPTION`](https://github.com/StrategicProjects/diario/blob/main/DESCRIPTION)
 
 Leite A, Vasconcelos H, Bezerra D, Wasiliew M, Amorim C, Ferreira F,
-Azevedo R, Nascimento Barreto J (2026). *diario: 'R' Interface to the
-'Diariodeobras' Application*. R package version 0.1.2,
-<https://github.com/StrategicProjects/diario>.
+Azevedo R, Nascimento Barreto J, Nunes Braz de Oliveira H (2026).
+*diario: 'R' Interface to the 'Diariodeobras' Application*. R package
+version 0.1.2, <https://github.com/StrategicProjects/diario>.
 
     @Manual{,
       title = {diario: 'R' Interface to the 'Diariodeobras' Application},
-      author = {André Leite and Hugo Vasconcelos and Diogo Bezerra and Marcos Wasiliew and Carlos Amorim and Felipe Ferreira and Roger Azevedo and Júlia {Nascimento Barreto}},
+      author = {André Leite and Hugo Vasconcelos and Diogo Bezerra and Marcos Wasiliew and Carlos Amorim and Felipe Ferreira and Roger Azevedo and Júlia {Nascimento Barreto} and Hortênsia {Nunes Braz de Oliveira}},
       year = {2026},
       note = {R package version 0.1.2},
       url = {https://github.com/StrategicProjects/diario},
